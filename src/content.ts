@@ -79,7 +79,7 @@ export const FAQS: Faq[] = [
 export const PRIVACY_SECTIONS: Array<[string, string]> = [
   [
     "What we collect",
-    "Repo Shield processes only what is needed to run: the GitHub repo names you type and the protection choices you make. The site uses no third-party trackers.",
+    "Repo Shield processes only what is needed to run: the GitHub repo names you type and the protection choices you make. Optional anonymous page-visit analytics are off by default.",
   ],
   [
     "What we run on your machines",
@@ -87,7 +87,7 @@ export const PRIVACY_SECTIONS: Array<[string, string]> = [
   ],
   [
     "Cookies & analytics",
-    "The site uses no third-party trackers. We keep minimal server logs for abuse prevention.",
+    "If you allow analytics on the public landing page, PostHog (US) receives the page path and an anonymous session ID. It receives no repository names, form data, or session recordings. Withdraw consent from Analytics preferences. We keep minimal server logs for abuse prevention.",
   ],
   [
     "Sharing",
